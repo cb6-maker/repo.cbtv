@@ -530,7 +530,7 @@ class HubliveStalkerClient:
         effective_proxy = use_proxy and (getattr(proxy_config, "USE_PROXY", False) or self.use_proxy)
         if effective_proxy and proxy_config:
             try:
-                return proxy_config.get_proxy_session(force=self.use_proxy)
+                return proxy_config.get_proxy_session(force=self.use_proxy, eu_only=(self.server_id == "s18"))
             except Exception:
                 pass
         s = requests.Session()

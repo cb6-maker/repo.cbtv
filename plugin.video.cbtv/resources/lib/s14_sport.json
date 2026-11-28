@@ -1,548 +1,608 @@
 [
   {
-    "name": "Sky Sport 24 Full HD",
-    "sid": "10938",
-    "icon": "https://i.postimg.cc/yd4CJHnf/Sky_Sport_24_-_Logo_2020.svg.png",
-    "category_id": "54"
+    "name": "Sky Sport 24 FHD",
+    "sid": "77313",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORT24.png",
+    "category_id": "11"
   },
   {
     "name": "Sky Sport 24 HD",
-    "sid": "260106",
-    "icon": "https://i.postimg.cc/yd4CJHnf/Sky_Sport_24_-_Logo_2020.svg.png",
-    "category_id": "54"
+    "sid": "77311",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORT24.png",
+    "category_id": "11"
   },
   {
     "name": "Sky Sport 24 SD",
-    "sid": "27191",
-    "icon": "https://i.postimg.cc/yd4CJHnf/Sky_Sport_24_-_Logo_2020.svg.png",
-    "category_id": "54"
+    "sid": "77312",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORT24.png",
+    "category_id": "11"
   },
   {
-    "name": "Sky Sport Uno Full HD",
-    "sid": "144642",
-    "icon": "https://i.postimg.cc/NFGsX2b6/Sky_Sport_Uno_2020_logo_svg.png",
-    "category_id": "54"
+    "name": "Sky Sport Uno FHD",
+    "sid": "201079",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTUNO.png",
+    "category_id": "11"
   },
   {
-    "name": "Sky Sport Uno  HD",
-    "sid": "144643",
-    "icon": "https://i.postimg.cc/NFGsX2b6/Sky_Sport_Uno_2020_logo_svg.png",
-    "category_id": "54"
+    "name": "Sky Sport Uno HD",
+    "sid": "77268",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTUNO.png",
+    "category_id": "11"
   },
   {
     "name": "Sky Sport Uno SD",
-    "sid": "27192",
-    "icon": "https://i.postimg.cc/NFGsX2b6/Sky_Sport_Uno_2020_logo_svg.png",
-    "category_id": "54"
+    "sid": "77269",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTUNO.png",
+    "category_id": "11"
   },
   {
-    "name": "Sky Sport Arena Full HD",
-    "sid": "26453",
-    "icon": "https://i.postimg.cc/NjHrW4hX/Sky_Sport_Arena_-_Logo_2020.svg.png",
-    "category_id": "54"
-  },
-  {
-    "name": "Sky Sport Arena HD",
-    "sid": "14297",
-    "icon": "https://i.postimg.cc/NjHrW4hX/Sky_Sport_Arena_-_Logo_2020.svg.png",
-    "category_id": "54"
-  },
-  {
-    "name": "Sky Sport Arena SD",
-    "sid": "35082",
-    "icon": "https://i.postimg.cc/NjHrW4hX/Sky_Sport_Arena_-_Logo_2020.svg.png",
-    "category_id": "54"
-  },
-  {
-    "name": "Sky Sport F1 Full HD",
-    "sid": "14314",
-    "icon": "https://i.postimg.cc/nrFfVDhB/Sky_Sports_F1_logo_2020_svg.png",
-    "category_id": "54"
-  },
-  {
-    "name": "Sky Sport F1 HD",
-    "sid": "6577",
-    "icon": "https://i.postimg.cc/nrFfVDhB/Sky_Sports_F1_logo_2020_svg.png",
-    "category_id": "54"
-  },
-  {
-    "name": "Sky Sport F1 SD",
-    "sid": "27195",
-    "icon": "https://i.postimg.cc/nrFfVDhB/Sky_Sports_F1_logo_2020_svg.png",
-    "category_id": "54"
-  },
-  {
-    "name": "Sky Sport MotoGP Full HD",
-    "sid": "14315",
-    "icon": "https://i.postimg.cc/pVnDzRrx/Sky_Sport_MotoGP_-_Logo_2020.svg.png",
-    "category_id": "54"
-  },
-  {
-    "name": "Sky Sport MotoGP HD",
-    "sid": "6576",
-    "icon": "https://i.postimg.cc/pVnDzRrx/Sky_Sport_MotoGP_-_Logo_2020.svg.png",
-    "category_id": "54"
-  },
-  {
-    "name": "Sky Sport Moto GP SD",
-    "sid": "27194",
-    "icon": "https://i.postimg.cc/pVnDzRrx/Sky_Sport_MotoGP_-_Logo_2020.svg.png",
-    "category_id": "54"
-  },
-  {
-    "name": "Sky Sport Golf Full HD",
-    "sid": "269770",
-    "icon": "https://i.postimg.cc/rsCZvXYP/golf.jpg",
-    "category_id": "54"
-  },
-  {
-    "name": "Sky Sport Golf  HD",
-    "sid": "269771",
-    "icon": "https://i.postimg.cc/rsCZvXYP/golf.jpg",
-    "category_id": "54"
-  },
-  {
-    "name": "Sky Sport Golf  SD",
-    "sid": "269772",
-    "icon": "https://i.postimg.cc/rsCZvXYP/golf.jpg",
-    "category_id": "54"
-  },
-  {
-    "name": "Sky Sport Tennis FHD",
-    "sid": "77972",
-    "icon": "https://i.postimg.cc/506JSr6z/Sky-Sport-Tennis-svg.png",
-    "category_id": "54"
-  },
-  {
-    "name": "Sky Sport Tennis HD",
-    "sid": "77973",
-    "icon": "https://i.postimg.cc/506JSr6z/Sky-Sport-Tennis-svg.png",
-    "category_id": "54"
-  },
-  {
-    "name": "Sky Sport Tennis SD",
-    "sid": "96742",
-    "icon": "https://i.postimg.cc/506JSr6z/Sky-Sport-Tennis-svg.png",
-    "category_id": "54"
-  },
-  {
-    "name": "Sky Sport Basket Full HD",
-    "sid": "14316",
-    "icon": "https://i.postimg.cc/Zq9BrxHn/Sky_Sport_Basket_-_Logo_2025.svg.png",
-    "category_id": "54"
-  },
-  {
-    "name": "Sky Sport Basket HD",
-    "sid": "14296",
-    "icon": "https://i.postimg.cc/Zq9BrxHn/Sky_Sport_Basket_-_Logo_2025.svg.png",
-    "category_id": "54"
-  },
-  {
-    "name": "Sky Sport Basket SD",
-    "sid": "96743",
-    "icon": "https://i.postimg.cc/Zq9BrxHn/Sky_Sport_Basket_-_Logo_2025.svg.png",
-    "category_id": "54"
-  },
-  {
-    "name": "Sky Sport Max Full HD",
-    "sid": "46740",
-    "icon": "https://i.postimg.cc/BZz9X5yt/Sky_Sport_Max_2023_logo.png",
-    "category_id": "54"
+    "name": "Sky Sport Max FHD",
+    "sid": "77318",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTMAX.png",
+    "category_id": "11"
   },
   {
     "name": "Sky Sport Max HD",
-    "sid": "14299",
-    "icon": "https://i.postimg.cc/BZz9X5yt/Sky_Sport_Max_2023_logo.png",
-    "category_id": "54"
+    "sid": "77316",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTMAX.png",
+    "category_id": "11"
   },
   {
     "name": "Sky Sport Max SD",
-    "sid": "27199",
-    "icon": "https://i.postimg.cc/BZz9X5yt/Sky_Sport_Max_2023_logo.png",
-    "category_id": "54"
+    "sid": "77317",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTMAX.png",
+    "category_id": "11"
+  },
+  {
+    "name": "Sky Sport Arena FHD",
+    "sid": "77259",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTARENA.png",
+    "category_id": "11"
+  },
+  {
+    "name": "Sky Sport Arena HD",
+    "sid": "77257",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTARENA.png",
+    "category_id": "11"
+  },
+  {
+    "name": "Sky Sport Arena SD",
+    "sid": "77258",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTARENA.png",
+    "category_id": "11"
+  },
+  {
+    "name": "Sky sport Tennis FHD",
+    "sid": "77322",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTTENNIS.png",
+    "category_id": "11"
+  },
+  {
+    "name": "Sky Sport Tennis HD",
+    "sid": "77321",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTTENNIS.png",
+    "category_id": "11"
+  },
+  {
+    "name": "Sky Sport Tennis SD",
+    "sid": "77323",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTTENNIS.png",
+    "category_id": "11"
+  },
+  {
+    "name": "Sky Sport Basket FHD",
+    "sid": "77328",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTBASKET.png",
+    "category_id": "11"
+  },
+  {
+    "name": "Sky Sport Basket HD",
+    "sid": "77326",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTBASKET.png",
+    "category_id": "11"
+  },
+  {
+    "name": "Sky Sport Basket SD",
+    "sid": "77327",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTBASKET.png",
+    "category_id": "11"
   },
   {
     "name": "Sky Sport Mix FHD",
-    "sid": "354098",
-    "icon": "https://i.postimg.cc/d3y8WwHt/Sky-Sport-Mix-Logo-2022-svg.webp",
-    "category_id": "54"
+    "sid": "224666",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTMIX.png",
+    "category_id": "11"
   },
   {
     "name": "Sky Sport Mix HD",
-    "sid": "237674",
-    "icon": "https://i.postimg.cc/d3y8WwHt/Sky-Sport-Mix-Logo-2022-svg.webp",
-    "category_id": "54"
+    "sid": "224667",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTMIX.png",
+    "category_id": "11"
   },
   {
     "name": "Sky Sport Mix SD",
-    "sid": "354101",
-    "icon": "https://i.postimg.cc/d3y8WwHt/Sky-Sport-Mix-Logo-2022-svg.webp",
-    "category_id": "54"
+    "sid": "224668",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTMIX.png",
+    "category_id": "11"
   },
   {
     "name": "Sky Sport Legend FHD",
-    "sid": "354099",
-    "icon": "https://i.postimg.cc/m29wjNJN/Sky-Sport-Legend-Logo-2025-svg.webp",
-    "category_id": "54"
+    "sid": "224669",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTLEGEND.png",
+    "category_id": "11"
   },
   {
     "name": "Sky Sport Legend HD",
-    "sid": "237675",
-    "icon": "https://i.postimg.cc/m29wjNJN/Sky-Sport-Legend-Logo-2025-svg.webp",
-    "category_id": "54"
+    "sid": "224670",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTLEGEND.png",
+    "category_id": "11"
   },
   {
     "name": "Sky Sport Legend SD",
-    "sid": "354100",
-    "icon": "https://i.postimg.cc/m29wjNJN/Sky-Sport-Legend-Logo-2025-svg.webp",
-    "category_id": "54"
+    "sid": "224671",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORTLEGEND.png",
+    "category_id": "11"
   },
   {
-    "name": "Top Calcio 24 HD",
-    "sid": "139656",
-    "icon": "https://i.postimg.cc/rskBK4xn/topcalcio24.png",
-    "category_id": "54"
+    "name": "Sky Sport Golf FHD",
+    "sid": "125147",
+    "icon": "https://r2.thesportsdb.com/images/media/channel/logo/5krkhb1751606826.png",
+    "category_id": "11"
   },
   {
-    "name": "EQUTV FHD",
-    "sid": "238368",
-    "icon": "https://i.postimg.cc/J76k5dnr/equtv.png",
-    "category_id": "54"
+    "name": "Sky Sport Golf HD",
+    "sid": "125148",
+    "icon": "https://r2.thesportsdb.com/images/media/channel/logo/5krkhb1751606826.png",
+    "category_id": "11"
   },
   {
-    "name": "EQUTV HD",
-    "sid": "238367",
-    "icon": "https://i.postimg.cc/J76k5dnr/equtv.png",
-    "category_id": "54"
+    "name": "Sky Sport Golf SD",
+    "sid": "111000",
+    "icon": "https://r2.thesportsdb.com/images/media/channel/logo/5krkhb1751606826.png",
+    "category_id": "11"
   },
   {
-    "name": "Eurosport 1 FHD",
-    "sid": "96725",
-    "icon": "https://i.postimg.cc/P5ZXQVZC/Eurosport_1_Logo_2015.png",
-    "category_id": "54"
-  },
-  {
-    "name": "EuroSport 1 HD",
-    "sid": "6568",
-    "icon": "https://i.postimg.cc/P5ZXQVZC/Eurosport_1_Logo_2015.png",
-    "category_id": "54"
-  },
-  {
-    "name": "Eurosport 2 FHD",
-    "sid": "96726",
-    "icon": "https://i.postimg.cc/tg4XGqwx/Eurosport_2_Logo_2015.png",
-    "category_id": "54"
-  },
-  {
-    "name": "EuroSport 2 HD",
-    "sid": "6567",
-    "icon": "https://i.postimg.cc/tg4XGqwx/Eurosport_2_Logo_2015.png",
-    "category_id": "54"
-  },
-  {
-    "name": "Rai Sport + HD",
-    "sid": "12705",
-    "icon": "https://i.postimg.cc/MTMGqNPj/Rai-Sport.png",
-    "category_id": "54"
-  },
-  {
-    "name": "Super Tennis Full HD",
-    "sid": "137741",
-    "icon": "https://i.postimg.cc/MHyDvsP9/Super-Tennis-HD.png",
-    "category_id": "54"
+    "name": "Super Tennis FHD",
+    "sid": "77282",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/PLUS/PLUS.png",
+    "category_id": "11"
   },
   {
     "name": "Super Tennis HD",
-    "sid": "6565",
-    "icon": "https://i.postimg.cc/MHyDvsP9/Super-Tennis-HD.png",
-    "category_id": "54"
+    "sid": "77281",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/PLUS/PLUS.png",
+    "category_id": "11"
   },
   {
-    "name": "Sportitalia LIVE 24 HD",
-    "sid": "97523",
-    "icon": "https://i.postimg.cc/CxxB9Pgb/Sport-Italia.png",
-    "category_id": "54"
+    "name": "Tennis + HD",
+    "sid": "238448",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgD49bIdTM6BR7G-R730aqB6uK1Yg13USwxg&s",
+    "category_id": "11"
   },
   {
-    "name": "Sportitalia Solo Calcio HD",
-    "sid": "97524",
-    "icon": "https://i.postimg.cc/dQR9Yxzf/SI-Solo-Calcio-logo-2019-svg.png",
-    "category_id": "54"
+    "name": "Super Tennis Plus 01 HD",
+    "sid": "239622",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/PLUS/PLUS1.png",
+    "category_id": "11"
   },
   {
-    "name": "Primavera 1 TV HD",
-    "sid": "6564",
-    "icon": "https://i.postimg.cc/qB9HPzHw/download.png",
-    "category_id": "54"
+    "name": "Super Tennis Plus 02 HD",
+    "sid": "239623",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/PLUS/PLUS2.png",
+    "category_id": "11"
   },
   {
-    "name": "Inter Channel HD",
-    "sid": "6563",
-    "icon": "https://i.postimg.cc/jdwPj39K/Inter-Channel.png",
-    "category_id": "54"
+    "name": "Super Tennis Plus 03 HD",
+    "sid": "239624",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/PLUS/PLUS3.png",
+    "category_id": "11"
   },
   {
-    "name": "Milan Channel HD",
-    "sid": "6561",
-    "icon": "https://i.postimg.cc/QtCVyHZs/Milan-Channel.png",
-    "category_id": "54"
+    "name": "Super Tennis Plus 04 HD",
+    "sid": "239625",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/PLUS/PLUS4.png",
+    "category_id": "11"
   },
   {
-    "name": "Lazio Channel FHD",
-    "sid": "510993",
-    "icon": "https://i.postimg.cc/qRNyCmR8/Lazio-Channel.png",
-    "category_id": "54"
+    "name": "Eurosport 1 FHD",
+    "sid": "111620",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/EUROSPORT1ROSSO.png",
+    "category_id": "11"
   },
   {
-    "name": "Juventus Play TV",
-    "sid": "511833",
-    "icon": "https://i.ibb.co/fk4QNt4/juventus.png",
-    "category_id": "54"
+    "name": "Eurosport 1 HD",
+    "sid": "77271",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/EUROSPORT1ROSSO.png",
+    "category_id": "11"
   },
   {
-    "name": "Rally TV FHD",
-    "sid": "354093",
-    "icon": "https://i.postimg.cc/7ZM3Wgjn/unnamed_(1).jpg",
-    "category_id": "54"
+    "name": "Eurosport 2 FHD",
+    "sid": "77272",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/EUROSPORT2ROSSO.png",
+    "category_id": "11"
   },
   {
-    "name": "Rally TV HD",
-    "sid": "354092",
-    "icon": "https://i.postimg.cc/7ZM3Wgjn/unnamed_(1).jpg",
-    "category_id": "54"
+    "name": "Eurosport 2 HD",
+    "sid": "77273",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/EUROSPORT2ROSSO.png",
+    "category_id": "11"
   },
   {
-    "name": "Red Bull TV FHD",
-    "sid": "478442",
-    "icon": "https://i.postimg.cc/L5SQ6gj0/download-(10).jpg",
-    "category_id": "54"
+    "name": "Inter Tv HD",
+    "sid": "80855",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Inter_TV_-_Logo_2021.png",
+    "category_id": "11"
   },
   {
-    "name": "Red Bull TV HD",
-    "sid": "478443",
-    "icon": "https://i.postimg.cc/L5SQ6gj0/download-(10).jpg",
-    "category_id": "54"
+    "name": "Milan Tv HD",
+    "sid": "77392",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Milan_TV_-_Logo_2016.png",
+    "category_id": "11"
   },
   {
-    "name": "Radio TV Serie A FHD",
-    "sid": "511005",
-    "icon": "https://i.postimg.cc/3wRmNYkk/download-(39).jpg",
-    "category_id": "54"
+    "name": "Lazio Style HD",
+    "sid": "34700",
+    "icon": "https://www.laziowiki.org/w/images/9/9f/Logo_Lazio_Style_Television.jpg",
+    "category_id": "11"
   },
   {
-    "name": "Radio TV Serie A HD",
-    "sid": "354096",
-    "icon": "https://i.postimg.cc/3wRmNYkk/download-(39).jpg",
-    "category_id": "54"
+    "name": "Juventus Play HD",
+    "sid": "130157",
+    "icon": "https://www.juventus.com/images/image/private/t_editorial_landscape_8_desktop_mobile/f_png/v1765909001/dev/elrnza6pnzeplaydfzhq.png",
+    "category_id": "11"
   },
   {
-    "name": "Radio TV Serie A SD",
-    "sid": "511163",
-    "icon": "https://i.postimg.cc/3wRmNYkk/download-(39).jpg",
-    "category_id": "54"
+    "name": "Top Calcio 24 HD",
+    "sid": "34726",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORT/SKYSPORT24.png",
+    "category_id": "11"
   },
   {
-    "name": "Unbeaten FHD",
-    "sid": "510995",
-    "icon": "https://i.postimg.cc/cHHssntY/unde.jpg",
-    "category_id": "54"
+    "name": "Top Calcio 24 SD",
+    "sid": "77287",
+    "icon": "https://www.litaliaindigitale.it/wp-content/uploads/2022/04/top-calcio-hd-b.png",
+    "category_id": "11"
   },
   {
-    "name": "Sky Sport Calcio  FHD",
-    "sid": "262824",
-    "icon": "https://i.postimg.cc/QNwVqMw0/Sky_Sport_Calcio_svg.png",
-    "category_id": "2144"
+    "name": "Rai Sport + FHD",
+    "sid": "248770",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Rai_Sport_-_Logo_2022.svg",
+    "category_id": "11"
+  },
+  {
+    "name": "Rai Sport + HD",
+    "sid": "77275",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Rai_Sport_-_Logo_2022.svg",
+    "category_id": "11"
+  },
+  {
+    "name": "Rai Sport + SD",
+    "sid": "248769",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Rai_Sport_-_Logo_2022.svg",
+    "category_id": "11"
+  },
+  {
+    "name": "ACI Sport HD",
+    "sid": "189660",
+    "icon": "https://www.acisport.it/img/logo_acisport.png",
+    "category_id": "11"
+  },
+  {
+    "name": "UK: Racing Tv",
+    "sid": "209619",
+    "icon": "https://pbs.twimg.com/profile_images/1613469493468045313/xAmP5QkU_400x400.jpg",
+    "category_id": "11"
+  },
+  {
+    "name": "EquTv HD",
+    "sid": "248764",
+    "icon": "https://www.centroequinoarcadia.it/wp-content/uploads/2023/05/equtv.png",
+    "category_id": "11"
+  },
+  {
+    "name": "EquTV SD",
+    "sid": "88037",
+    "icon": "https://www.centroequinoarcadia.it/wp-content/uploads/2023/05/equtv.png",
+    "category_id": "11"
+  },
+  {
+    "name": "Equidia Tv HD",
+    "sid": "207342",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh6y06hrVYlD-hys-JenBXb1BgcdSr0KyD7w&s",
+    "category_id": "11"
+  },
+  {
+    "name": "Horse Tv HD",
+    "sid": "238453",
+    "icon": "https://gruppoitalianoecoledelegerete.wordpress.com/wp-content/uploads/2014/02/class_horse_tv.jpg",
+    "category_id": "11"
+  },
+  {
+    "name": "Ippica 01 SD ᴾᴴ",
+    "sid": "207330",
+    "icon": "https://png.pngtree.com/png-clipart/20230914/original/pngtree-horse-racing-png-image_12160315.png",
+    "category_id": "11"
+  },
+  {
+    "name": "Ippica 02 SD ᴾᴴ",
+    "sid": "207331",
+    "icon": "https://png.pngtree.com/png-clipart/20230914/original/pngtree-horse-racing-png-image_12160315.png",
+    "category_id": "11"
+  },
+  {
+    "name": "Sport Italia Live 24 HD Primavera",
+    "sid": "77279",
+    "icon": "https://www.tvdream.net/img/si-solocalcio.png",
+    "category_id": "11"
+  },
+  {
+    "name": "Sport Italia Plus HD",
+    "sid": "77278",
+    "icon": "https://www.tvdream.net/img/si-solocalcio.png",
+    "category_id": "11"
+  },
+  {
+    "name": "Sport Italia Solo Calcio HD",
+    "sid": "77277",
+    "icon": "https://www.tvdream.net/img/si-solocalcio.png",
+    "category_id": "11"
+  },
+  {
+    "name": "Bike Channel HD",
+    "sid": "77283",
+    "icon": "https://upload.wikimedia.org/wikipedia/en/1/1b/Bike_%28TV_channel%29_logo.png",
+    "category_id": "11"
+  },
+  {
+    "name": "Sky Sport Calcio FHD",
+    "sid": "91423",
+    "icon": "https://r2.thesportsdb.com/images/media/channel/logo/70ud6o1656963115.png",
+    "category_id": "13"
   },
   {
     "name": "Sky Sport Calcio HD",
-    "sid": "262825",
-    "icon": "https://i.postimg.cc/QNwVqMw0/Sky_Sport_Calcio_svg.png",
-    "category_id": "2144"
+    "sid": "239988",
+    "icon": "https://r2.thesportsdb.com/images/media/channel/logo/70ud6o1656963115.png",
+    "category_id": "13"
   },
   {
-    "name": "Sky Sport Calcio  Sd",
-    "sid": "262823",
-    "icon": "https://i.postimg.cc/QNwVqMw0/Sky_Sport_Calcio_svg.png",
-    "category_id": "2144"
+    "name": "Sky Sport Calcio SD",
+    "sid": "77361",
+    "icon": "https://r2.thesportsdb.com/images/media/channel/logo/70ud6o1656963115.png",
+    "category_id": "13"
   },
   {
-    "name": "Sky Bar Serie A 1 HD",
-    "sid": "268080",
-    "icon": "https://i.postimg.cc/Vv8wC7fS/Sky-Sport-Business-1-Logo-2025-svg-(1).png",
-    "category_id": "2201"
+    "name": "Sky Sport 251 FHD",
+    "sid": "77365",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/251.png",
+    "category_id": "13"
   },
   {
-    "name": "Sky Bar Serie A 2 HD",
-    "sid": "268081",
-    "icon": "https://i.postimg.cc/Vv8wC7fS/Sky-Sport-Business-1-Logo-2025-svg-(1).png",
-    "category_id": "2201"
-  },
-  {
-    "name": "Sky Bar Serie A 3 HD",
-    "sid": "268082",
-    "icon": "https://i.postimg.cc/Vv8wC7fS/Sky-Sport-Business-1-Logo-2025-svg-(1).png",
-    "category_id": "2201"
-  },
-  {
-    "name": "Sky Sport  251 FHD",
-    "sid": "262820",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
-  },
-  {
-    "name": "Sky Sport  251 HD",
-    "sid": "262821",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "name": "Sky Sport 251 HD",
+    "sid": "77363",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/251.png",
+    "category_id": "13"
   },
   {
     "name": "Sky Sport 251 SD",
-    "sid": "262822",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "sid": "77364",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/251.png",
+    "category_id": "13"
   },
   {
-    "name": "Sky Sport  252 FHD",
-    "sid": "262817",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "name": "Sky Sport 252 FHD",
+    "sid": "77368",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/252.png",
+    "category_id": "13"
   },
   {
-    "name": "Sky Sport  252 HD",
-    "sid": "262819",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "name": "Sky Sport 252 HD",
+    "sid": "77366",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/252.png",
+    "category_id": "13"
   },
   {
     "name": "Sky Sport 252 SD",
-    "sid": "262818",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "sid": "77367",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/252.png",
+    "category_id": "13"
   },
   {
-    "name": "Sky Sport  253 FHD",
-    "sid": "262814",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "name": "Sky Sport 253 FHD",
+    "sid": "238893",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/253.png",
+    "category_id": "13"
   },
   {
-    "name": "Sky Sport  253 HD",
-    "sid": "262816",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "name": "Sky Sport 253 HD",
+    "sid": "238892",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/253.png",
+    "category_id": "13"
   },
   {
     "name": "Sky Sport 253 SD",
-    "sid": "262815",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "sid": "77370",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/253.png",
+    "category_id": "13"
   },
   {
-    "name": "Sky Sport  254 FHD",
-    "sid": "262812",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "name": "Sky Sport 254 FHD",
+    "sid": "77373",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/254.png",
+    "category_id": "13"
   },
   {
-    "name": "Sky Sport  254 HD",
-    "sid": "262813",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "name": "Sky Sport 254 HD",
+    "sid": "77372",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/254.png",
+    "category_id": "13"
   },
   {
     "name": "Sky Sport 254 SD",
-    "sid": "262811",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "sid": "77374",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/254.png",
+    "category_id": "13"
   },
   {
-    "name": "Sky Sport  255 FHD",
-    "sid": "262809",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "name": "Sky Sport 255 FHD",
+    "sid": "77376",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/255.png",
+    "category_id": "13"
   },
   {
-    "name": "Sky Sport  255 HD",
-    "sid": "262810",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "name": "Sky Sport 255 HD",
+    "sid": "77375",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/255.png",
+    "category_id": "13"
   },
   {
-    "name": "Sky Sport 255 Sd",
-    "sid": "262808",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "name": "Sky Sport 255 SD",
+    "sid": "77377",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/255.png",
+    "category_id": "13"
   },
   {
-    "name": "Sky Sport  256 FHD",
-    "sid": "262806",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "name": "Sky Sport 256 FHD",
+    "sid": "77379",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/256.png",
+    "category_id": "13"
   },
   {
-    "name": "Sky Sport  256 HD",
-    "sid": "262807",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "name": "Sky Sport 256 HD",
+    "sid": "77378",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/256.png",
+    "category_id": "13"
   },
   {
-    "name": "Sky Sport 256 Sd",
-    "sid": "262805",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "name": "Sky Sport 256 SD",
+    "sid": "77380",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/256.png",
+    "category_id": "13"
   },
   {
-    "name": "Sky Sport  257 FHD",
-    "sid": "262804",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "name": "Sky Sport 257 FHD",
+    "sid": "77381",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/257.png",
+    "category_id": "13"
   },
   {
-    "name": "Sky Sport  257 HD",
-    "sid": "262803",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.pngv",
-    "category_id": "2144"
+    "name": "Sky Sport 257 HD",
+    "sid": "77382",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/257.png",
+    "category_id": "13"
   },
   {
-    "name": "Sky Sport  257 SD",
-    "sid": "262802",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
-  },
-  {
-    "name": "Sky Sport 258 FHD",
-    "sid": "382970",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "name": "Sky Sport 257 SD",
+    "sid": "77383",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/257.png",
+    "category_id": "13"
   },
   {
     "name": "Sky Sport 258 HD",
-    "sid": "262801",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
-  },
-  {
-    "name": "Sky Sport 258 SD",
-    "sid": "262799",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
-  },
-  {
-    "name": "Sky Sport 259 FHD",
-    "sid": "382971",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "sid": "125820",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/258.png",
+    "category_id": "13"
   },
   {
     "name": "Sky Sport 259 HD",
-    "sid": "262797",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "sid": "125821",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/SKYSPORTNEW/259.png",
+    "category_id": "13"
   },
   {
-    "name": "Sky Sport 259 SD",
-    "sid": "262796",
-    "icon": "https://i.postimg.cc/JzQbd0cC/Sky-Sport-Logo-2020-svg.png",
-    "category_id": "2144"
+    "name": "ES: Eurosport 01 HD",
+    "sid": "81548",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE-WHk0uyntnpjrM6_i3dgDo4m_wkKC6GlYcUs8h2ofA&s",
+    "category_id": "29"
+  },
+  {
+    "name": "ES: Eurosport 02 HD",
+    "sid": "81549",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE-WHk0uyntnpjrM6_i3dgDo4m_wkKC6GlYcUs8h2ofA&s",
+    "category_id": "29"
+  },
+  {
+    "name": "Sky Sport F1 ⁴ᴷ",
+    "sid": "191486",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/F1EMOTOGP/SKYSPORTF1R.png",
+    "category_id": "25"
+  },
+  {
+    "name": "Sky Sport F1 FHD",
+    "sid": "111182",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/F1EMOTOGP/SKYSPORTF1R.png",
+    "category_id": "25"
+  },
+  {
+    "name": "Sky Sport F1 HD",
+    "sid": "111183",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/F1EMOTOGP/SKYSPORTF1.png",
+    "category_id": "25"
+  },
+  {
+    "name": "Sky Sport F1 SD",
+    "sid": "111184",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/F1EMOTOGP/SKYSPORTF1.png",
+    "category_id": "25"
+  },
+  {
+    "name": "Sky Sport MotoGp ⁴ᴷ",
+    "sid": "219245",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/F1EMOTOGP/SKYSPORTMOTOGP.png",
+    "category_id": "25"
+  },
+  {
+    "name": "Sky Sport MotoGp FHD",
+    "sid": "111187",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/F1EMOTOGP/SKYSPORTMOTOGP.png",
+    "category_id": "25"
+  },
+  {
+    "name": "Sky Sport MotoGp HD",
+    "sid": "111186",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/F1EMOTOGP/SKYSPORTMOTOGP.png",
+    "category_id": "25"
+  },
+  {
+    "name": "Sky Sport MotoGp SD",
+    "sid": "111185",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/F1EMOTOGP/SKYSPORTMOTOGP.png",
+    "category_id": "25"
+  },
+  {
+    "name": "IT | Eurosport 1 | HD",
+    "sid": "115012",
+    "icon": "https://i.pinimg.com/originals/7f/81/1e/7f811ec52904736d6cd0df8799d77c12.png",
+    "category_id": "150"
+  },
+  {
+    "name": "IT | Eurosport 2 | HD",
+    "sid": "115013",
+    "icon": "https://i.pinimg.com/originals/7f/81/1e/7f811ec52904736d6cd0df8799d77c12.png",
+    "category_id": "150"
+  },
+  {
+    "name": "IT | Eurosport 3 | HD",
+    "sid": "115014",
+    "icon": "https://i.pinimg.com/originals/7f/81/1e/7f811ec52904736d6cd0df8799d77c12.png",
+    "category_id": "150"
+  },
+  {
+    "name": "IT | Eurosport 4 | HD",
+    "sid": "115015",
+    "icon": "https://i.pinimg.com/originals/7f/81/1e/7f811ec52904736d6cd0df8799d77c12.png",
+    "category_id": "150"
+  },
+  {
+    "name": "IT | Eurosport 5 | HD",
+    "sid": "115016",
+    "icon": "https://i.pinimg.com/originals/7f/81/1e/7f811ec52904736d6cd0df8799d77c12.png",
+    "category_id": "150"
+  },
+  {
+    "name": "IT | Eurosport 6 | HD",
+    "sid": "115017",
+    "icon": "https://i.pinimg.com/originals/7f/81/1e/7f811ec52904736d6cd0df8799d77c12.png",
+    "category_id": "150"
   }
 ]

@@ -22,14 +22,14 @@ S14_IDLE_TIMEOUT_SECONDS = 180.0
 
 HLS_SERVERS = {
     's14': {
-        'base_url': 'http://ios.dragonsdog.com/live/peppedent/Rl8HYEmMFn24',
+        'base_url': 'http://ottrunph.cloudfys.uk:2086/live/follica/1ERE8',
         'headers': {
             'User-Agent': 'VLC/3.0.20 LibVLC/3.0.20',
             'Accept': 'audio/x-mpegurl,application/vnd.apple.mpegurl,text/plain,*/*',
             'Cache-Control': 'no-cache'
         },
         'pin_host': True,
-        'exclude_hosts': ('load2.sploadbl.date', 'load6.sploadbl.org.uk'),
+        'exclude_hosts': (),
         'tag': 'S14',
     },
     's17': {

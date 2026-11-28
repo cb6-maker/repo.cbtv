@@ -1,218 +1,134 @@
 [
   {
-    "name": "Sky Uno FULL HD",
-    "sid": "156253",
-    "icon": "https://i.postimg.cc/VkkN9wTY/Sky_Uno_Logo_2021_svg.png",
-    "category_id": "61"
+    "name": "Sky Uno FHD",
+    "sid": "77291",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew//INTRATTENIMENTOECULTURA/skyuno.png",
+    "category_id": "6"
   },
   {
     "name": "Sky Uno HD",
-    "sid": "156252",
-    "icon": "https://i.postimg.cc/VkkN9wTY/Sky_Uno_Logo_2021_svg.png",
-    "category_id": "61"
+    "sid": "77288",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew//INTRATTENIMENTOECULTURA/skyuno.png",
+    "category_id": "6"
   },
   {
     "name": "Sky Uno SD",
-    "sid": "156251",
-    "icon": "https://i.postimg.cc/VkkN9wTY/Sky_Uno_Logo_2021_svg.png",
-    "category_id": "61"
+    "sid": "200738",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew//INTRATTENIMENTOECULTURA/skyuno.png",
+    "category_id": "6"
   },
   {
     "name": "Sky Uno Plus FHD",
-    "sid": "356398",
-    "icon": "https://i.postimg.cc/FHbzRLhS/resize.png",
-    "category_id": "61"
-  },
-  {
-    "name": "Sky Uno Plus HD",
-    "sid": "356400",
-    "icon": "https://i.postimg.cc/FHbzRLhS/resize.png",
-    "category_id": "61"
+    "sid": "77292",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Sky_Uno_%2B_-_Logo_2025.svg/3840px-Sky_Uno_%2B_-_Logo_2025.svg.png",
+    "category_id": "6"
   },
   {
     "name": "Sky Uno Plus SD",
-    "sid": "356399",
-    "icon": "https://i.postimg.cc/FHbzRLhS/resize.png",
-    "category_id": "61"
+    "sid": "236599",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Sky_Uno_%2B_-_Logo_2025.svg/3840px-Sky_Uno_%2B_-_Logo_2025.svg.png",
+    "category_id": "6"
   },
   {
-    "name": "Sky Atlantic Full HD",
-    "sid": "27364",
-    "icon": "https://i.postimg.cc/nzbZWfdH/Logo_Sky_Atlantic.png",
-    "category_id": "61"
+    "name": "Sky Atlantic FHD",
+    "sid": "77297",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew//INTRATTENIMENTOECULTURA/skyatlantic.png",
+    "category_id": "6"
   },
   {
     "name": "Sky Atlantic HD",
-    "sid": "6555",
-    "icon": "https://i.postimg.cc/nzbZWfdH/Logo_Sky_Atlantic.png",
-    "category_id": "61"
+    "sid": "77294",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew//INTRATTENIMENTOECULTURA/skyatlantic.png",
+    "category_id": "6"
   },
   {
     "name": "Sky Atlantic SD",
-    "sid": "27183",
-    "icon": "https://i.postimg.cc/nzbZWfdH/Logo_Sky_Atlantic.png",
-    "category_id": "61"
-  },
-  {
-    "name": "Sky Investigation Full HD",
-    "sid": "26431",
-    "icon": "https://i.postimg.cc/RZ2z3zx3/Sky_Investigation_television_channel_svg.png",
-    "category_id": "61"
-  },
-  {
-    "name": "Sky Investigation HD",
-    "sid": "6551",
-    "icon": "https://i.postimg.cc/RZ2z3zx3/Sky_Investigation_television_channel_svg.png",
-    "category_id": "61"
-  },
-  {
-    "name": "Sky Investigation SD",
-    "sid": "96737",
-    "icon": "https://i.postimg.cc/RZ2z3zx3/Sky_Investigation_television_channel_svg.png",
-    "category_id": "61"
+    "sid": "200739",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew//INTRATTENIMENTOECULTURA/skyatlantic.png",
+    "category_id": "6"
   },
   {
     "name": "Sky Serie FHD",
-    "sid": "173104",
-    "icon": "https://i.postimg.cc/k5WLB6cP/Sky_Serie_svg.png",
-    "category_id": "61"
+    "sid": "77298",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/INTRATTENIMENTOECULTURA/skyserie.png",
+    "category_id": "6"
   },
   {
-    "name": "Sky Serie HD",
-    "sid": "173106",
-    "icon": "https://i.postimg.cc/k5WLB6cP/Sky_Serie_svg.png",
-    "category_id": "61"
+    "name": "Sky Series HD",
+    "sid": "200731",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/INTRATTENIMENTOECULTURA/skyserie.png",
+    "category_id": "6"
   },
   {
     "name": "Sky Serie SD",
-    "sid": "173105",
-    "icon": "https://i.postimg.cc/k5WLB6cP/Sky_Serie_svg.png",
-    "category_id": "61"
+    "sid": "200734",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/INTRATTENIMENTOECULTURA/skyserie.png",
+    "category_id": "6"
   },
   {
-    "name": "Sky Collection FHD",
-    "sid": "352412",
-    "icon": "https://i.postimg.cc/52jtY9R9/sky-collection-removebg-preview.png",
-    "category_id": "61"
+    "name": "Sky Investigation FHD",
+    "sid": "77305",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/INTRATTENIMENTOECULTURA/skyinvestigation.png",
+    "category_id": "6"
   },
   {
-    "name": "Sky Collection HD",
-    "sid": "352413",
-    "icon": "https://i.postimg.cc/52jtY9R9/sky-collection-removebg-preview.png",
-    "category_id": "61"
+    "name": "Sky Investigation HD",
+    "sid": "77304",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/INTRATTENIMENTOECULTURA/skyinvestigation.png",
+    "category_id": "6"
   },
   {
-    "name": "Sky Collection SD",
-    "sid": "352414",
-    "icon": "https://i.postimg.cc/52jtY9R9/sky-collection-removebg-preview.png",
-    "category_id": "61"
-  },
-  {
-    "name": "Sky Adventure HD",
-    "sid": "340029",
-    "icon": "https://i.postimg.cc/SQBLnYRX/Sky-Adventure-Logo-1080p.png",
-    "category_id": "62"
-  },
-  {
-    "name": "Sky Adventure SD",
-    "sid": "478453",
-    "icon": "https://i.postimg.cc/SQBLnYRX/Sky-Adventure-Logo-1080p.png",
-    "category_id": "62"
-  },
-  {
-    "name": "Sky Nature FHD",
-    "sid": "173228",
-    "icon": "https://i.postimg.cc/Lsk0Hd9d/Sky_Nature_2021_svg.png",
-    "category_id": "62"
-  },
-  {
-    "name": "Sky Nature HD",
-    "sid": "173227",
-    "icon": "https://i.postimg.cc/Lsk0Hd9d/Sky_Nature_2021_svg.png",
-    "category_id": "62"
+    "name": "Sky Investigation SD",
+    "sid": "200737",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/INTRATTENIMENTOECULTURA/skyinvestigation.png",
+    "category_id": "6"
   },
   {
     "name": "Sky Documentaries FHD",
-    "sid": "173107",
-    "icon": "https://i.postimg.cc/d30c8H0z/Sky-Documentaries.png",
-    "category_id": "62"
+    "sid": "77509",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/INTRATTENIMENTOECULTURA/skydocumentaries.png",
+    "category_id": "8"
   },
   {
     "name": "Sky Documentaries HD",
-    "sid": "173109",
-    "icon": "https://i.postimg.cc/d30c8H0z/Sky-Documentaries.png",
-    "category_id": "62"
+    "sid": "77508",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/INTRATTENIMENTOECULTURA/skydocumentaries.png",
+    "category_id": "8"
   },
   {
-    "name": "Sky Documentaries SD",
-    "sid": "173108",
-    "icon": "https://i.postimg.cc/d30c8H0z/Sky-Documentaries.png",
-    "category_id": "62"
+    "name": "Sky Nature FHD",
+    "sid": "77337",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/INTRATTENIMENTOECULTURA/skynature.png",
+    "category_id": "8"
   },
   {
-    "name": "Sky Arte Full HD",
-    "sid": "137692",
-    "icon": "https://i.postimg.cc/QxR61NVC/SKY_ARTE.png",
-    "category_id": "62"
+    "name": "Sky Nature HD",
+    "sid": "77336",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew/INTRATTENIMENTOECULTURA/skynature.png",
+    "category_id": "8"
   },
   {
-    "name": "Sky Arte HD",
-    "sid": "6605",
-    "icon": "https://i.postimg.cc/QxR61NVC/SKY_ARTE.png",
-    "category_id": "62"
-  },
-  {
-    "name": "Sky Crime Full HD",
-    "sid": "62123",
-    "icon": "https://i.postimg.cc/63fs122h/Sky_Crime_DE_Logo_2021_svg.png",
-    "category_id": "62"
+    "name": "Sky Crime FHD",
+    "sid": "77339",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew//INTRATTENIMENTOECULTURA/skycrime.png",
+    "category_id": "8"
   },
   {
     "name": "Sky Crime HD",
-    "sid": "6614",
-    "icon": "https://i.postimg.cc/63fs122h/Sky_Crime_DE_Logo_2021_svg.png",
-    "category_id": "62"
+    "sid": "77340",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew//INTRATTENIMENTOECULTURA/skycrime.png",
+    "category_id": "8"
   },
   {
-    "name": "Sky Crime SD",
-    "sid": "29141",
-    "icon": "https://i.postimg.cc/63fs122h/Sky_Crime_DE_Logo_2021_svg.png",
-    "category_id": "62"
+    "name": "Sky Arte FHD",
+    "sid": "77519",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew//INTRATTENIMENTOECULTURA/skyarte.png",
+    "category_id": "8"
   },
   {
-    "name": "SKY TG 24 FHD",
-    "sid": "478448",
-    "icon": "https://i.postimg.cc/Z5HpYY3P/download-24.jpg",
-    "category_id": "66"
-  },
-  {
-    "name": "SKY TG 24 HD",
-    "sid": "6669",
-    "icon": "https://i.postimg.cc/Z5HpYY3P/download-24.jpg",
-    "category_id": "66"
-  },
-  {
-    "name": "SKY TG 24 SD",
-    "sid": "478449",
-    "icon": "https://i.postimg.cc/Z5HpYY3P/download-24.jpg",
-    "category_id": "66"
-  },
-  {
-    "name": "Sky Nick Jr FHD",
-    "sid": "342741",
-    "icon": "https://i.postimg.cc/HnhTr4BT/Nick-Jr.png",
-    "category_id": "63"
-  },
-  {
-    "name": "Sky Nick Jr HD",
-    "sid": "6624",
-    "icon": "https://i.postimg.cc/HnhTr4BT/Nick-Jr.png",
-    "category_id": "63"
-  },
-  {
-    "name": "Sky Nick Jr SD",
-    "sid": "478458",
-    "icon": "https://i.postimg.cc/HnhTr4BT/Nick-Jr.png",
-    "category_id": "63"
+    "name": "Sky Arte HD",
+    "sid": "77518",
+    "icon": "http://loghi98jsajdfbnrr8rewebdbuwd30.ufcfan.org:2222/home/www-data/downloads/LoghiNew//INTRATTENIMENTOECULTURA/skyarte.png",
+    "category_id": "8"
   }
 ]
