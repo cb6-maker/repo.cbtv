@@ -915,15 +915,17 @@ def search_live_channels(query=None):
     xbmcplugin.endOfDirectory(HANDLE)
 
 def list_sport():
-    """Sottomenu Sport organizzato per sorgente (14, 12, 46, VPN)"""
+    """Sottomenu Sport organizzato per sorgente (14, 15, 12, 46, VPN)"""
     xbmcplugin.setContent(HANDLE, 'videos')
     
     add_directory_item("[COLOR lime][B]Sky Sport (14)[/B][/COLOR]", {"action": "list_s14_channels", "cat": "sport"}, icon=get_tile("tile_sky_sport.png"))
+    add_directory_item("[COLOR springgreen][B]Sky Sport (15)[/B][/COLOR]", {"action": "list_s15_channels", "cat": "sport"}, icon=get_tile("tile_sky_sport.png"))
     add_directory_item("[COLOR lightblue][B]Sky Sport (12)[/B][/COLOR]", {"action": "list_eagle_genres", "eb_type": "sky_sport", "server_id": "s12"}, icon=get_tile("tile_sky_sport.png"))
     add_directory_item("[COLOR cyan][B]Sky Sport (46)[/B][/COLOR]", {"action": "list_eagle_genres", "eb_type": "sky_sport", "server_id": "s46"}, icon=get_tile("tile_sky_sport.png"))
     add_directory_item("[COLOR magenta][B]Sky Sport (VPN)[/B][/COLOR]", {"action": "list_eagle_genres", "eb_type": "sky_sport", "server_id": "s18"}, icon=get_tile("tile_sky_sport.png"))
     
     add_directory_item("[COLOR limegreen][B]Dazn (14)[/B][/COLOR]", {"action": "list_s14_channels", "cat": "dazn"}, icon=get_tile("tile_dazn.png"))
+    add_directory_item("[COLOR mediumspringgreen][B]Dazn (15)[/B][/COLOR]", {"action": "list_s15_channels", "cat": "dazn"}, icon=get_tile("tile_dazn.png"))
     add_directory_item("[COLOR lightsalmon][B]Dazn (12)[/B][/COLOR]", {"action": "list_eagle_genres", "eb_type": "dazn_only", "server_id": "s12"}, icon=get_tile("tile_dazn.png"))
     add_directory_item("[COLOR orange][B]Dazn (46)[/B][/COLOR]", {"action": "list_eagle_genres", "eb_type": "dazn_only", "server_id": "s46"}, icon=get_tile("tile_dazn.png"))
     add_directory_item("[COLOR magenta][B]Dazn (VPN)[/B][/COLOR]", {"action": "list_eagle_genres", "eb_type": "dazn_only", "server_id": "s18"}, icon=get_tile("tile_dazn.png"))
@@ -932,9 +934,10 @@ def list_sport():
 
 
 def menu_entertainment():
-    """Sottomenu Canali Intrattenimento con scelta sorgente (14, 12, 46, VPN)"""
+    """Sottomenu Canali Intrattenimento con scelta sorgente (14, 15, 12, 46, VPN)"""
     xbmcplugin.setContent(HANDLE, 'videos')
     add_directory_item("[COLOR lime][B]Intrattenimento (14)[/B][/COLOR]", {"action": "list_s14_channels", "cat": "tv"}, icon=get_tile("tile_sky_intrattenimento.png"))
+    add_directory_item("[COLOR springgreen][B]Intrattenimento (15)[/B][/COLOR]", {"action": "list_s15_channels", "cat": "tv"}, icon=get_tile("tile_sky_intrattenimento.png"))
     add_directory_item("[COLOR lightblue][B]Intrattenimento (12)[/B][/COLOR]", {"action": "list_eagle_genres", "eb_type": "sky_tv", "server_id": "s12"}, icon=get_tile("tile_sky_intrattenimento.png"))
     add_directory_item("[COLOR cyan][B]Intrattenimento (46)[/B][/COLOR]", {"action": "list_eagle_genres", "eb_type": "sky_tv", "server_id": "s46"}, icon=get_tile("tile_sky_intrattenimento.png"))
     add_directory_item("[COLOR magenta][B]Intrattenimento (VPN)[/B][/COLOR]", {"action": "list_eagle_genres", "eb_type": "sky_tv", "server_id": "s18"}, icon=get_tile("tile_sky_intrattenimento.png"))
@@ -942,9 +945,10 @@ def menu_entertainment():
 
 
 def menu_cinema():
-    """Sottomenu Canali Cinema con scelta sorgente (14, 12, 46, VPN)"""
+    """Sottomenu Canali Cinema con scelta sorgente (14, 15, 12, 46, VPN)"""
     xbmcplugin.setContent(HANDLE, 'videos')
     add_directory_item("[COLOR lime][B]Cinema (14)[/B][/COLOR]", {"action": "list_s14_channels", "cat": "cinema"}, icon=get_tile("tile_sky_cinema.png"))
+    add_directory_item("[COLOR springgreen][B]Cinema (15)[/B][/COLOR]", {"action": "list_s15_channels", "cat": "cinema"}, icon=get_tile("tile_sky_cinema.png"))
     add_directory_item("[COLOR yellow][B]Cinema (12)[/B][/COLOR]", {"action": "list_eagle_genres", "eb_type": "sky_cinema", "server_id": "s12"}, icon=get_tile("tile_sky_cinema.png"))
     add_directory_item("[COLOR gold][B]Cinema (46)[/B][/COLOR]", {"action": "list_eagle_genres", "eb_type": "sky_cinema", "server_id": "s46"}, icon=get_tile("tile_sky_cinema.png"))
     add_directory_item("[COLOR gold][B]Primafila (46)[/B][/COLOR]", {"action": "list_eagle_genres", "eb_type": "primafila", "server_id": "s46"}, icon=get_tile("tile_sky_cinema.png"))
@@ -990,6 +994,11 @@ def list_s14_channels(cat):
     _list_static_server_channels("s14", "play_s14_channel", cat)
 
 
+def list_s15_channels(cat):
+    """Elenca i canali del Server 15 (riusa i JSON di Server 14)"""
+    _list_static_server_channels("s14", "play_s15_channel", cat)
+
+
 def list_s17_channels(cat):
     """Elenca i canali del Server 17 salvati nei rispettivi JSON"""
     _list_static_server_channels("s17", "play_s17_channel", cat)
@@ -1031,6 +1040,11 @@ def _play_hls_proxy_channel(sid, name, source="s14"):
 def play_s14_channel(sid, name):
     """Risolve e avvia lo stream HLS da Server 14 tramite proxy locale serializzato"""
     _play_hls_proxy_channel(sid, name, source="s14")
+
+
+def play_s15_channel(sid, name):
+    """Risolve e avvia lo stream HLS da Server 15 tramite proxy locale serializzato"""
+    _play_hls_proxy_channel(sid, name, source="s15")
 
 
 def play_s17_channel(sid, name):
@@ -2167,6 +2181,10 @@ if __name__ == '__main__':
         list_s14_channels(params.get('cat'))
     elif action == 'play_s14_channel':
         play_s14_channel(params.get('sid'), params.get('name'))
+    elif action == 'list_s15_channels':
+        list_s15_channels(params.get('cat'))
+    elif action == 'play_s15_channel':
+        play_s15_channel(params.get('sid'), params.get('name'))
     elif action == 'list_s17_channels':
         list_s17_channels(params.get('cat'))
     elif action == 'play_s17_channel':

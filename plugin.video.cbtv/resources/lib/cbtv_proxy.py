@@ -32,6 +32,17 @@ HLS_SERVERS = {
         'exclude_hosts': (),
         'tag': 'S14',
     },
+    's15': {
+        'base_url': 'http://primark.mywire.org:26650/live/guarinanto/GETT1',
+        'headers': {
+            'User-Agent': 'VLC/3.0.20 LibVLC/3.0.20',
+            'Accept': 'audio/x-mpegurl,application/vnd.apple.mpegurl,text/plain,*/*',
+            'Cache-Control': 'no-cache'
+        },
+        'pin_host': True,
+        'exclude_hosts': (),
+        'tag': 'S15',
+    },
     's17': {
         'base_url': 'http://103.205.18.126/live/elettro1/h0cg1VkmhN',
         'headers': {
