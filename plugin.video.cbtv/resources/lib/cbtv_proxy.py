@@ -783,7 +783,7 @@ class FreeshotProxyHandler(BaseHTTPRequestHandler):
         from urllib.parse import unquote_plus
         from resources.lib.hublive_stalker import HubliveStalkerClient
 
-        server_id = params.get('server_id') or 's18'
+        server_id = params.get('server_id') or 's12'
         sid = params.get('sid') or ''
         sids = params.get('sids') or sid
         cmd = params.get('cmd') or (f"ffmpeg http://localhost/ch/{sid}_" if sid else '')
@@ -796,11 +796,11 @@ class FreeshotProxyHandler(BaseHTTPRequestHandler):
 
         def _split_url_ua(raw_u):
             if not raw_u:
-                return None, client.UA if server_id == "s18" else client.STREAM_UA
+                return None, client.STREAM_UA
             if "|User-Agent=" in raw_u:
                 u_part, ua_part = raw_u.split("|User-Agent=", 1)
                 return u_part, unquote_plus(ua_part)
-            return raw_u, (client.UA if server_id == "s18" else client.STREAM_UA)
+            return raw_u, client.STREAM_UA
 
         stream_url, stream_ua = _split_url_ua(cur_url_raw)
         if not stream_url:

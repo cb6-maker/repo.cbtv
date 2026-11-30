@@ -90,24 +90,6 @@ class HubliveStalkerClient:
         "00:1A:79:B6:E3:F9", "A0:BB:3E:FF:D1:F6",
     }
 
-    # Server 18 (z1mag / zerotv - Porta 8080 non soggetta a blocchi AGCOM / Piracy Shield)
-    # 45 MAC verificati attivi senza VPN (30 da S18 + 15 da S66 zerotv.eu, 2026-11-22), ordinati per scadenza (2028 -> 2027 -> 2026)
-    PORTAL_18_URL = "http://z1mag.xyz:8080"
-    PORTAL_18_MACS = [
-        "00:1A:79:10:DE:C7", "00:1A:79:1F:0F:F3", "00:1A:79:07:C0:F4", "00:1A:79:14:6D:47",
-        "00:1A:79:10:E1:47", "00:1A:79:14:E0:99", "00:1A:79:6E:2C:B6", "00:1A:79:7C:6B:BF",
-        "00:1A:79:0C:A6:60", "00:1A:79:13:59:AB", "00:1A:79:A1:FA:4A", "00:1A:79:C2:7A:3E",
-        "00:1A:79:C3:C9:95", "00:1A:79:23:01:11", "00:1A:79:BB:F1:74", "00:1A:79:22:FF:AE",
-        "00:1A:79:A0:E6:A7", "00:1A:79:22:AD:EE", "00:1A:79:6F:4F:00", "00:1A:79:34:67:AC",
-        "00:1A:79:14:64:A1", "00:1A:79:C4:06:6D", "00:1A:79:07:C5:88", "00:1A:79:1A:67:A3",
-        "00:1A:79:07:C3:38", "00:1A:79:07:C1:00", "00:1A:79:10:3F:FD", "00:1A:79:14:61:CE",
-        "00:1A:79:13:53:81", "00:1A:79:08:50:D1", "00:1A:79:1F:12:7F", "00:1A:79:A0:E4:BF",
-        "00:1A:79:77:02:4D", "00:1A:79:10:40:CB", "00:1A:79:13:54:CF", "00:1A:79:14:64:52",
-        "00:1A:79:77:01:2E", "00:1A:79:14:64:AD", "00:1A:79:01:70:B5", "00:1A:79:14:E7:39",
-        "00:1A:79:77:04:6D", "00:1A:79:A2:8B:54", "00:1A:79:C0:1D:96", "00:1A:79:1F:19:40",
-        "00:1A:79:BA:B6:BF"
-    ]
-
     # Server 12 (Direct IP 204.52.191.254 - Motore primario WebApp, no blocchi AGCOM / Piracy Shield)
     PORTAL_12_URL = "http://204.52.191.254:80"
     PORTAL_12_MACS = [
@@ -127,7 +109,7 @@ class HubliveStalkerClient:
     ]
 
     # Server 46 (mega-cluster Trex/Light-OTT: me.mdmfista.com + light-ott.net + watchtivo-8k.com + nexusconnects.org)
-    # Completamente separato da s18, s12 e s50. Nessun fallback tra server.
+    # Completamente separato da s12 e s50. Nessun fallback tra server.
     # Pool isolato ai 28 MAC verificati funzionanti (sync remoto da staycanuca/hub disabilitato).
     PORTAL_46_URL = "http://me.mdmfista.com:80"
     PORTAL_46_MACS = [
@@ -144,8 +126,8 @@ class HubliveStalkerClient:
     # Set di sessione condiviso per escludere all'istante qualsiasi MAC caduto spontaneamente durante la riproduzione
     DROPPED_MACS = set()
 
-    PORTAL_1_URL = PORTAL_18_URL
-    PORTAL_1_MACS = PORTAL_18_MACS
+    PORTAL_1_URL = PORTAL_12_URL
+    PORTAL_1_MACS = PORTAL_12_MACS
 
     REMOTE_HUB_URL = "https://raw.githubusercontent.com/staycanuca/hub/main/servers.json"
 
@@ -156,7 +138,7 @@ class HubliveStalkerClient:
     # ---- inizializzazione ----
     def __init__(self, server_id="s12"):
         self.server_id = server_id
-        # Solo s46 usa i proxy Webshare per l'handshake; s18 (VPN) e s12 usano la connessione diretta/VPN del dispositivo
+        # Solo s46 usa i proxy Webshare per l'handshake; s12/s50 usano la connessione diretta/VPN del dispositivo
         self.use_proxy = (server_id == "s46")
         if server_id == "s50":
             self.portal_url = self.PORTAL_50_URL
@@ -164,9 +146,6 @@ class HubliveStalkerClient:
         elif server_id == "s46":
             self.portal_url = self.PORTAL_46_URL
             self.mac_pool = list(self.PORTAL_46_MACS)
-        elif server_id == "s18":
-            self.portal_url = self.PORTAL_18_URL
-            self.mac_pool = list(self.PORTAL_18_MACS)
         else:
             self.portal_url = self.PORTAL_12_URL
             self.mac_pool = list(self.PORTAL_12_MACS)
@@ -252,11 +231,8 @@ class HubliveStalkerClient:
         if not servers_data or not isinstance(servers_data, list):
             return
 
-        # Per s18, s12 e s46 usa esclusivamente i pool selezionati e verificati (PORTAL_18_MACS, PORTAL_12_MACS, PORTAL_46_MACS),
+        # Per s12 e s46 usa esclusivamente i pool selezionati e verificati (PORTAL_12_MACS, PORTAL_46_MACS),
         # evitando l'inquinamento con MAC non verificati da staycanuca/hub.
-        if self.server_id == "s18":
-            self.mac_pool = [m for m in self.PORTAL_18_MACS if m not in self.DROPPED_MACS]
-            return
         if self.server_id == "s12":
             self.mac_pool = [m for m in self.PORTAL_12_MACS if m not in self.DROPPED_MACS]
             return
@@ -699,9 +675,7 @@ class HubliveStalkerClient:
         if not candidate_cmds:
             return None, None
 
-        if self.server_id == "s18":
-            verified_base = self.PORTAL_18_MACS
-        elif self.server_id == "s12":
+        if self.server_id == "s12":
             verified_base = self.PORTAL_12_MACS
         elif self.server_id == "s46":
             verified_base = self.PORTAL_46_MACS
@@ -871,7 +845,7 @@ class HubliveStalkerClient:
                                 xbmc.log(f"[CBTV-HB] Redirect 302 via proxy fallito su {self.server_id}: {e_red}", xbmc.LOGWARNING)
                     else:
                         final_target = final_dest if (self.use_proxy and final_dest) else final_url
-                    stream_ua = self.UA if self.server_id == "s18" else self.STREAM_UA
+                    stream_ua = self.STREAM_UA
 
                 final_url_with_ua = f"{final_target}|User-Agent={quote_plus(stream_ua)}"
                 self.last_resolved_sid = curr_sid
@@ -976,15 +950,6 @@ class HubliveStalkerClient:
                 {"id": "18", "title": "IT| GOLD TV HEVC"},
                 {"id": "419", "title": "IT| GENERALE HD/4K"},
                 {"id": "294", "title": "IT| DOCUMENTARIO HD/4K"}
-            ]
-        elif self.server_id == "s18":
-            fallback_genres = [
-                {"id": "923", "title": "IT ✨ SPORT"},
-                {"id": "1233", "title": "IT ✨ DAZN"},
-                {"id": "924", "title": "IT ✨ CINEMA"},
-                {"id": "922", "title": "IT ✨ ITALIA"},
-                {"id": "925", "title": "IT ✨ CULTURA"},
-                {"id": "1332", "title": "IT ✨ HEVC"}
             ]
         else:
             fallback_genres = [
@@ -1094,10 +1059,10 @@ class HubliveStalkerClient:
     # ---- API pubblica con logica Fallback ----
     def get_sky_tv_channels(self, force_refresh=False):
         """Canali Intrattenimento, Serie TV e Documentari. Caricamento istantaneo con ricarica opzionale."""
-        fb_name = "s50_tv_fallback.json" if self.server_id in ("s50", "s46") else ("s18_tv_fallback.json" if self.server_id == "s18" else "sky_tv_fallback.json")
+        fb_name = "s50_tv_fallback.json" if self.server_id in ("s50", "s46") else "sky_tv_fallback.json"
         if not force_refresh:
             cached = self._get_cache("sky_tv")
-            if cached and len(cached) >= (4 if self.server_id == "s18" else 5):
+            if cached and len(cached) >= 5:
                 return cached
             fallback = self._load_fallback(fb_name)
             if fallback:
@@ -1147,7 +1112,7 @@ class HubliveStalkerClient:
 
     def get_sky_cinema_channels(self, force_refresh=False):
         """Canali Sky Cinema. Caricamento istantaneo con ricarica opzionale."""
-        fb_name = "s50_cinema_fallback.json" if self.server_id in ("s50", "s46") else ("s18_cinema_fallback.json" if self.server_id == "s18" else "sky_cinema_fallback.json")
+        fb_name = "s50_cinema_fallback.json" if self.server_id in ("s50", "s46") else "sky_cinema_fallback.json"
         if not force_refresh:
             cached = self._get_cache("sky_cinema")
             if cached and len(cached) > 5:
@@ -1194,7 +1159,7 @@ class HubliveStalkerClient:
 
     def get_sky_sport_channels(self, force_refresh=False):
         """Canali Sky Sport. Caricamento istantaneo con ricarica opzionale."""
-        fb_name = "s50_sport_fallback.json" if self.server_id in ("s50", "s46") else ("s18_sport_fallback.json" if self.server_id == "s18" else "sky_sport_fallback.json")
+        fb_name = "s50_sport_fallback.json" if self.server_id in ("s50", "s46") else "sky_sport_fallback.json"
         if not force_refresh:
             cached = self._get_cache("sky_sport")
             if cached and len(cached) > 10:
@@ -1255,7 +1220,7 @@ class HubliveStalkerClient:
 
     def get_dazn_channels(self, force_refresh=False):
         """Canali DAZN essenziali. Caricamento istantaneo con ricarica opzionale."""
-        fb_name = "s50_dazn_fallback.json" if self.server_id in ("s50", "s46") else ("s18_dazn_fallback.json" if self.server_id == "s18" else "dazn_fallback.json")
+        fb_name = "s50_dazn_fallback.json" if self.server_id in ("s50", "s46") else "dazn_fallback.json"
         if not force_refresh:
             cached = self._get_cache("dazn")
             if cached and len(cached) > 5:
