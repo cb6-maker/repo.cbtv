@@ -156,8 +156,8 @@ class HubliveStalkerClient:
     # ---- inizializzazione ----
     def __init__(self, server_id="s12"):
         self.server_id = server_id
-        # s46 e s18 richiedono proxy estero per l'handshake (bloccano IP italiani); s12/s50 usano USE_PROXY globale
-        self.use_proxy = (server_id in ("s46", "s18"))
+        # Solo s46 usa i proxy Webshare per l'handshake; s18 (VPN) e s12 usano la connessione diretta/VPN del dispositivo
+        self.use_proxy = (server_id == "s46")
         if server_id == "s50":
             self.portal_url = self.PORTAL_50_URL
             self.mac_pool = list(self.PORTAL_50_MACS)
