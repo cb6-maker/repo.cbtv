@@ -28,7 +28,8 @@ HLS_SERVERS = {
             'Accept': 'audio/x-mpegurl,application/vnd.apple.mpegurl,text/plain,*/*',
             'Cache-Control': 'no-cache'
         },
-        'pin_host': True,
+        'pin_host': False,
+        'sync_nodes': True,
         'exclude_hosts': (),
         'tag': 'S14',
     },
@@ -39,7 +40,8 @@ HLS_SERVERS = {
             'Accept': 'audio/x-mpegurl,application/vnd.apple.mpegurl,text/plain,*/*',
             'Cache-Control': 'no-cache'
         },
-        'pin_host': True,
+        'pin_host': False,
+        'sync_nodes': True,
         'exclude_hosts': (),
         'tag': 'S15',
     },
@@ -388,6 +390,7 @@ def _s14_worker_loop(sess_key, worker_id=None):
         sid = _init.get('sid', sess_key)
     cfg = HLS_SERVERS.get(source, HLS_SERVERS['s14'])
     pin_mode = cfg.get('pin_host', True)
+    sync_nodes = cfg.get('sync_nodes', False)
     poll_ok = cfg.get('poll_ok', 5.0)
     poll_same = cfg.get('poll_same', 2.0)
     poll_fail = cfg.get('poll_fail', 1.0)
@@ -448,7 +451,7 @@ def _s14_worker_loop(sess_key, worker_id=None):
                         sess['last_loc'] = fetched_loc
                     seg_dict = sess.setdefault('segments', {})
                     host_offsets = sess.setdefault('host_offsets', {})
-                    if not pin_mode and new_host:
+                    if not pin_mode and not sync_nodes and new_host:
                         offset = host_offsets.get(new_host, 0)
                     else:
                         offset = sess.get('seq_offset', 0)
@@ -456,42 +459,40 @@ def _s14_worker_loop(sess_key, worker_id=None):
                     floor_seq = max(max_seq, sess.get('last_kodi_seq', 0))
                     new_max = new_segs[-1][0] + offset
                     lag = floor_seq - new_max
-                    if not pin_mode and (lag > 0 or (new_max - floor_seq) > 30) and stalled_for <= 30.0:
+                    if not pin_mode and not sync_nodes and (lag > 0 or (new_max - floor_seq) > 30) and stalled_for <= 30.0:
+                        stale_skip = True
+                    elif sync_nodes and lag > 0 and lag <= 10 and stalled_for <= 30.0:
+                        # Nodo sincronizzato leggermente indietro di qualche secondo: salta senza rimappare
                         stale_skip = True
                     else:
-                        seq_reset = (lag > 10) if not pin_mode else (new_max < floor_seq)
+                        seq_reset = (lag > 10) if (not pin_mode and not sync_nodes) else (new_max < floor_seq)
                         host_switched = pin_mode and bool(new_host and pinned_host and new_host != pinned_host)
                         if host_switched or seq_reset:
-                            # Cambio nodo (se pin_mode) o reset encoder da 0:
-                            # su cambio nodo ricalcola SEMPRE l'offset in modo contiguo da floor_seq + 1
-                            # (mai sommare il vecchio seq_offset del nodo precedente!) così EXT-X-MEDIA-SEQUENCE
-                            # non fa salti enormi (es. 449 -> 899) e #EXT-X-DISCONTINUITY resta sempre nella finestra.
-                            if host_switched:
-                                tail = new_segs[-3:] if len(new_segs) >= 3 else new_segs
+                            # Verifica prima se il nuovo nodo e' gia' sincronizzato (segmenti strettamente > floor_seq)
+                            forward = [x for x in new_segs if (x[0] + offset) > floor_seq]
+                            if forward and (forward[0][0] + offset) <= floor_seq + 15:
+                                # Nodi sincronizzati: mantieni offset invariato e accoda SOLO segmenti nuovi (zero salti indietro)
+                                new_segs = forward
+                                sess['pinned_host'] = new_host or pinned_host
+                                if host_switched:
+                                    _s14_log(f"NODE_SYNC_SWITCH sid={sid} t={elapsed}s {pinned_host} -> {new_host} next={forward[0][0] + offset}", source=source)
+                            else:
+                                # Vero reset encoder o nodo con numerazione scollegata: rimappa SOLO dall'ultimo segmento
+                                # (mai [-3:] che reinserisce 10-20s gia' riprodotti) con #EXT-X-DISCONTINUITY.
+                                tail = new_segs[-1:]
                                 offset = floor_seq + 1 - tail[0][0]
-                                sess['seq_offset'] = offset
+                                if not pin_mode and not sync_nodes and new_host:
+                                    host_offsets[new_host] = offset
+                                else:
+                                    sess['seq_offset'] = offset
                                 first_local = tail[0][0] + offset
                                 new_segs = tail
-                            else:
-                                forward = [x for x in new_segs if (x[0] + offset) > floor_seq]
-                                if forward and (forward[0][0] + offset) <= floor_seq + 20:
-                                    first_local = forward[0][0] + offset
-                                    new_segs = forward
-                                else:
-                                    tail = new_segs[-2:]
-                                    offset = floor_seq + 1 - tail[0][0]
-                                    if not pin_mode and new_host:
-                                        host_offsets[new_host] = offset
-                                    else:
-                                        sess['seq_offset'] = offset
-                                    first_local = tail[0][0] + offset
-                                    new_segs = tail
-                            sess['pinned_host'] = new_host or pinned_host
-                            sess['node_min_seq'] = first_local
-                            sess.setdefault('disc_seqs', set()).add(first_local)
-                            sess['disc_total'] = sess.get('disc_total', 0) + 1
-                            tag = "SEQ_RESET" if (not host_switched and seq_reset) else "NODE_SWITCH"
-                            _s14_log(f"{tag} sid={sid} t={elapsed}s {pinned_host} -> {new_host} from={first_local}", xbmc.LOGWARNING, source=source)
+                                sess['pinned_host'] = new_host or pinned_host
+                                sess['node_min_seq'] = first_local
+                                sess.setdefault('disc_seqs', set()).add(first_local)
+                                sess['disc_total'] = sess.get('disc_total', 0) + 1
+                                tag = "SEQ_RESET" if (not host_switched and seq_reset) else "NODE_SWITCH"
+                                _s14_log(f"{tag} sid={sid} t={elapsed}s {pinned_host} -> {new_host} from={first_local}", xbmc.LOGWARNING, source=source)
                         elif repin:
                             _s14_log(f"REPIN_SAME sid={sid} t={elapsed}s stallo={stalled_for:.0f}s host={new_host} (continua senza buchi)", source=source)
                         elif new_host and not pin_mode:
@@ -504,16 +505,16 @@ def _s14_worker_loop(sess_key, worker_id=None):
                             if local <= kodi_floor:
                                 continue
                             if local >= sess.get('media_seq', 0):
-                                # Su server con pin_host (S14) aggiorna SEMPRE l'URL col token fresco per tutti i segmenti
-                                # non ancora completati da Kodi (> kodi_floor).
-                                if pin_mode or local not in seg_dict:
+                                # Su server con pin_host o sync_nodes (S14/S15) aggiorna SEMPRE l'URL col token fresco
+                                # per tutti i segmenti non ancora completati da Kodi (> kodi_floor).
+                                if pin_mode or sync_nodes or local not in seg_dict:
                                     seg_dict[local] = (inf, url)
                         if has_new_segment:
                             sess['last_new_ts'] = time.time()
-                        # Su S14 (stesso nodo), il server upstream mantiene in vita solo i 6 segmenti di new_segs:
-                        # rimuovi i segmenti dello stesso nodo già cancellati dal server (< min_live)
+                        # Su S14/S15 il server upstream mantiene in vita solo i 6 segmenti di new_segs:
+                        # rimuovi i segmenti già cancellati dal server (< min_live)
                         # così Kodi non richiede mai segmenti ormai inesistenti sul server.
-                        if pin_mode and not host_switched and not seq_reset and new_segs:
+                        if (pin_mode or sync_nodes) and not host_switched and not seq_reset and new_segs:
                             min_live = new_segs[0][0] + offset
                             node_min = sess.get('node_min_seq', 0)
                             for old_k in list(seg_dict.keys()):
@@ -561,7 +562,9 @@ class FreeshotProxyHandler(BaseHTTPRequestHandler):
         seq = params.get('seq', '?')
         source = params.get('src', 's14')
         sess_key = f"{source}:{sid}" if sid else ""
-        pin_mode = HLS_SERVERS.get(source, HLS_SERVERS['s14']).get('pin_host', True)
+        cfg_srv = HLS_SERVERS.get(source, HLS_SERVERS['s14'])
+        pin_mode = cfg_srv.get('pin_host', True)
+        sync_nodes = cfg_srv.get('sync_nodes', False)
         if not seg_url:
             self.send_response(400)
             self.end_headers()
@@ -608,9 +611,9 @@ class FreeshotProxyHandler(BaseHTTPRequestHandler):
                     target_s = actual_seq if actual_seq is not None else seq_num
                     if target_s in seg_dict and seg_dict[target_s][1] != seg_url:
                         return seg_dict[target_s][1]
-            # Se il token in cache era scaduto, chiedi un manifest fresco allo STESSO nodo (pinned_h)
-            if pin_mode and pinned_h and not _S14_STOP_EVENT.is_set():
-                f_segs, f_host, _ = _s14_fetch_manifest(sid, pinned_host=pinned_h, source=source)
+            # Se il token in cache era scaduto, chiedi un manifest fresco (stesso nodo se pin_mode, altrimenti qualsiasi nodo sincronizzato)
+            if (pin_mode or sync_nodes) and (not pin_mode or pinned_h) and not _S14_STOP_EVENT.is_set():
+                f_segs, f_host, _ = _s14_fetch_manifest(sid, pinned_host=(pinned_h if pin_mode else None), source=source)
                 if f_segs:
                     with S14_LOCK:
                         sess = S14_SESSION_CACHE.get(sess_key)
@@ -680,36 +683,44 @@ class FreeshotProxyHandler(BaseHTTPRequestHandler):
                 # A riproduzione avviata MAI iniettare byte di un altro encoder sullo stesso seq senza #EXT-X-DISCONTINUITY
                 # (causa velocizzazioni video su Firestick/MediaCodec): lasciamo fare NODE_SWITCH pulito al worker.
                 _s14_log(f"SEG_FAIL_TRIGGER_REPIN sid={sid} seq={seq} host={bad_host} err={last_err} (bad_hosts={bad_hosts})", xbmc.LOGWARNING, source=source)
-        if data and not pin_mode and sess_key and seq_num is not None:
+        if data and sess_key and seq_num is not None:
             sig = len(data)
+            cand_pts = self._segment_first_pts(data)
             candidates = []
             recent_snapshot = set()
+            prev_pts = None
+            is_disc_seq = False
             with S14_LOCK:
                 sess = S14_SESSION_CACHE.get(sess_key)
                 if sess:
                     recent = sess.setdefault('recent_sigs', [])
                     recent_snapshot = set(recent)
-                    if sig in recent_snapshot:
+                    prev_pts = sess.get('last_served_pts')
+                    target_s = actual_seq if actual_seq is not None else seq_num
+                    is_disc_seq = target_s in sess.get('disc_seqs', set())
+                    dup_sig = (sig in recent_snapshot)
+                    pts_back = (not is_disc_seq) and self._pts_is_backward(cand_pts, prev_pts)
+                    if dup_sig or pts_back:
                         segs_map = sess.get('segments', {})
                         for step in (1, 2, 3):
-                            nxt = segs_map.get(seq_num + step)
+                            nxt = segs_map.get(target_s + step)
                             if nxt and nxt[1] != seg_url:
-                                candidates.append((seq_num + step, nxt[1]))
+                                candidates.append((target_s + step, nxt[1]))
             for cand_seq, cand_url in candidates:
                 data2, att2, ms2, _ = _s14_download_segment(cand_url, sid=sid, seq=str(cand_seq), source=source)
                 if data2:
                     sig2 = len(data2)
-                    if sig2 not in recent_snapshot and sig2 != sig:
-                        _s14_log(f"SEG_DEDUP sid={sid} seq={seq} -> {cand_seq} bytes={len(data2)} ms={ms2}", xbmc.LOGWARNING, source=source)
-                        data, attempt, ms, sig = data2, att2, ms2, sig2
-                        with S14_LOCK:
-                            sess = S14_SESSION_CACHE.get(sess_key)
-                            if sess and cand_seq > sess.get('last_kodi_seq', 0):
-                                sess['last_kodi_seq'] = cand_seq
+                    pts2 = self._segment_first_pts(data2)
+                    if sig2 not in recent_snapshot and sig2 != sig and (is_disc_seq or not self._pts_is_backward(pts2, prev_pts)):
+                        _s14_log(f"SEG_DEDUP sid={sid} seq={seq} -> {cand_seq} bytes={len(data2)} ms={ms2} pts={cand_pts}->{pts2}", xbmc.LOGWARNING, source=source)
+                        data, attempt, ms, sig, cand_pts = data2, att2, ms2, sig2, pts2
+                        actual_seq = cand_seq
                         break
             with S14_LOCK:
                 sess = S14_SESSION_CACHE.get(sess_key)
                 if sess:
+                    if cand_pts is not None:
+                        sess['last_served_pts'] = cand_pts
                     recent = sess.setdefault('recent_sigs', [])
                     recent.append(sig)
                     if len(recent) > 6:
@@ -769,6 +780,34 @@ class FreeshotProxyHandler(BaseHTTPRequestHandler):
             | (b3 << 7)
             | ((b4 & 0xFE) >> 1)
         )
+
+    @classmethod
+    def _segment_first_pts(cls, data):
+        """Estrae il primo PTS MPEG-TS valido (90 kHz) nei primi 300 pacchetti del segmento .ts, o None."""
+        if not data or len(data) < 188:
+            return None
+        start = data.find(b'\x47')
+        if start < 0:
+            return None
+        limit = min(len(data) - 188, start + 300 * 188)
+        for pos in range(start, limit + 1, 188):
+            if data[pos] != 0x47:
+                continue
+            pts = cls._extract_ts_pts(data[pos:pos + 188])
+            if pts is not None:
+                return pts
+        return None
+
+    @staticmethod
+    def _pts_is_backward(cand_pts, prev_pts):
+        """Ritorna True se cand_pts è uguale o precedente a prev_pts (salto indietro fino a 10 min, 33-bit safe)."""
+        if cand_pts is None or prev_pts is None:
+            return False
+        pts_mod = 1 << 33
+        back_ticks = (prev_pts - cand_pts) % pts_mod
+        # 0 <= back_ticks <= 600s (10 min): stesso segmento (0) o salto indietro reale;
+        # oltre 10 min indica un reset encoder a 0 (da non bloccare).
+        return back_ticks <= (600 * 90000)
 
     def _handle_hb_ts(self, params):
         """
