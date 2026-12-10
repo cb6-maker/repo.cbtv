@@ -991,8 +991,8 @@ def list_s14_channels(cat):
 
 
 def list_s15_channels(cat):
-    """Elenca i canali del Server 15 (riusa i JSON di Server 14)"""
-    _list_static_server_channels("s14", "play_s15_channel", cat)
+    """Elenca i canali del Server 15 salvati nei rispettivi JSON"""
+    _list_static_server_channels("s15", "play_s15_channel", cat)
 
 
 def list_s17_channels(cat):

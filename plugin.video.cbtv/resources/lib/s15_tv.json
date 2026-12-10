@@ -1,0 +1,308 @@
+[
+  {
+    "name": "Sky Atlantic +1 Hd",
+    "sid": "293245",
+    "icon": "",
+    "category_id": "109"
+  },
+  {
+    "name": "Sky Nature +1 HD",
+    "sid": "293244",
+    "icon": "",
+    "category_id": "109"
+  },
+  {
+    "name": "Sky Series +1 HD",
+    "sid": "293243",
+    "icon": "",
+    "category_id": "109"
+  },
+  {
+    "name": "Sky Arte hd +1",
+    "sid": "293242",
+    "icon": "",
+    "category_id": "109"
+  },
+  {
+    "name": "Sky Investigation HD +1",
+    "sid": "293241",
+    "icon": "",
+    "category_id": "109"
+  },
+  {
+    "name": "Sky Uno FHD",
+    "sid": "20",
+    "icon": "https://i.ibb.co/9gRffjY/Sky-Uno-Logo-2021-svg.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Uno FHD (PLUS)",
+    "sid": "87953",
+    "icon": "https://i.ibb.co/9gRffjY/Sky-Uno-Logo-2021-svg.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Uno HD",
+    "sid": "21",
+    "icon": "https://i.ibb.co/9gRffjY/Sky-Uno-Logo-2021-svg.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Uno HD (PLUS)",
+    "sid": "87954",
+    "icon": "https://i.ibb.co/9gRffjY/Sky-Uno-Logo-2021-svg.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Uno SD",
+    "sid": "22",
+    "icon": "https://i.ibb.co/9gRffjY/Sky-Uno-Logo-2021-svg.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Uno Plus FHD",
+    "sid": "275461",
+    "icon": "https://i.ibb.co/9gRffjY/Sky-Uno-Logo-2021-svg.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Uno Plus HD",
+    "sid": "275462",
+    "icon": "https://i.ibb.co/9gRffjY/Sky-Uno-Logo-2021-svg.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Uno Plus SD",
+    "sid": "275463",
+    "icon": "https://i.ibb.co/9gRffjY/Sky-Uno-Logo-2021-svg.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Serie FHD",
+    "sid": "17",
+    "icon": "https://i.imgur.com/ofaaIKf.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Serie HD",
+    "sid": "18",
+    "icon": "https://i.imgur.com/ofaaIKf.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Serie SD",
+    "sid": "19",
+    "icon": "https://i.imgur.com/ofaaIKf.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Investigation FHD",
+    "sid": "14",
+    "icon": "https://www.movietele.it/wp-content/themes/mvtl/images/guidetv/logo_11246.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Investigation FHD (PLUS)",
+    "sid": "87944",
+    "icon": "https://www.movietele.it/wp-content/themes/mvtl/images/guidetv/logo_11246.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Investigation HD",
+    "sid": "15",
+    "icon": "https://www.movietele.it/wp-content/themes/mvtl/images/guidetv/logo_11246.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Investigation HD (PLUS)",
+    "sid": "87945",
+    "icon": "https://www.movietele.it/wp-content/themes/mvtl/images/guidetv/logo_11246.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Investigation SD",
+    "sid": "16",
+    "icon": "https://www.movietele.it/wp-content/themes/mvtl/images/guidetv/logo_11246.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Crime FHD",
+    "sid": "5",
+    "icon": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sky_Crime_DE_Logo_2021.svg/960px-Sky_Crime_DE_Logo_2021.svg.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Crime FHD (PLUS)",
+    "sid": "87935",
+    "icon": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sky_Crime_DE_Logo_2021.svg/960px-Sky_Crime_DE_Logo_2021.svg.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Crime HD",
+    "sid": "6",
+    "icon": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sky_Crime_DE_Logo_2021.svg/960px-Sky_Crime_DE_Logo_2021.svg.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Crime HD (PLUS)",
+    "sid": "87936",
+    "icon": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sky_Crime_DE_Logo_2021.svg/960px-Sky_Crime_DE_Logo_2021.svg.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Crime SD",
+    "sid": "7",
+    "icon": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sky_Crime_DE_Logo_2021.svg/960px-Sky_Crime_DE_Logo_2021.svg.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Atlantic FHD",
+    "sid": "11",
+    "icon": "https://www.movietele.it/wp-content/themes/mvtl/images/guidetv/logo_9095.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Atlantic FHD (PLUS)",
+    "sid": "87941",
+    "icon": "https://www.movietele.it/wp-content/themes/mvtl/images/guidetv/logo_9095.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Atlantic HD",
+    "sid": "12",
+    "icon": "https://www.movietele.it/wp-content/themes/mvtl/images/guidetv/logo_9095.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Atlantic HD (PLUS)",
+    "sid": "87942",
+    "icon": "https://www.movietele.it/wp-content/themes/mvtl/images/guidetv/logo_9095.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Atlantic SD",
+    "sid": "13",
+    "icon": "https://www.movietele.it/wp-content/themes/mvtl/images/guidetv/logo_9095.png",
+    "category_id": "114"
+  },
+  {
+    "name": "Sky Arte FHD",
+    "sid": "151",
+    "icon": "https://www.movietele.it/wp-content/themes/mvtl/images/guidetv/logo_8473.png",
+    "category_id": "134"
+  },
+  {
+    "name": "Sky Arte FHD (PLUS)",
+    "sid": "88235",
+    "icon": "https://www.movietele.it/wp-content/themes/mvtl/images/guidetv/logo_8473.png",
+    "category_id": "134"
+  },
+  {
+    "name": "Sky Arte HD",
+    "sid": "152",
+    "icon": "https://www.movietele.it/wp-content/themes/mvtl/images/guidetv/logo_8473.png",
+    "category_id": "134"
+  },
+  {
+    "name": "Sky Arte HD (PLUS)",
+    "sid": "88236",
+    "icon": "https://www.movietele.it/wp-content/themes/mvtl/images/guidetv/logo_8473.png",
+    "category_id": "134"
+  },
+  {
+    "name": "Sky Arte SD",
+    "sid": "153",
+    "icon": "https://www.movietele.it/wp-content/themes/mvtl/images/guidetv/logo_8473.png",
+    "category_id": "134"
+  },
+  {
+    "name": "Sky Documentaries FHD",
+    "sid": "154",
+    "icon": "https://i.imgur.com/bCJZZo6.png",
+    "category_id": "134"
+  },
+  {
+    "name": "Sky Documentaries FHD (PLUS)",
+    "sid": "98506",
+    "icon": "https://i.imgur.com/bCJZZo6.png",
+    "category_id": "134"
+  },
+  {
+    "name": "Sky Documentaries HD",
+    "sid": "155",
+    "icon": "https://i.imgur.com/bCJZZo6.png",
+    "category_id": "134"
+  },
+  {
+    "name": "Sky Documentaries HD (PLUS)",
+    "sid": "98507",
+    "icon": "https://i.imgur.com/bCJZZo6.png",
+    "category_id": "134"
+  },
+  {
+    "name": "Sky Documentaries SD",
+    "sid": "156",
+    "icon": "https://i.imgur.com/bCJZZo6.png",
+    "category_id": "134"
+  },
+  {
+    "name": "Sky Nature FHD",
+    "sid": "157",
+    "icon": "https://i.imgur.com/NWKIfXy.png",
+    "category_id": "134"
+  },
+  {
+    "name": "Sky Nature FHD (PLUS)",
+    "sid": "88241",
+    "icon": "https://i.imgur.com/NWKIfXy.png",
+    "category_id": "134"
+  },
+  {
+    "name": "Sky Nature HD",
+    "sid": "158",
+    "icon": "https://i.imgur.com/NWKIfXy.png",
+    "category_id": "134"
+  },
+  {
+    "name": "Sky Nature HD (PLUS)",
+    "sid": "88242",
+    "icon": "https://i.imgur.com/NWKIfXy.png",
+    "category_id": "134"
+  },
+  {
+    "name": "Sky Nature SD",
+    "sid": "159",
+    "icon": "https://i.imgur.com/NWKIfXy.png",
+    "category_id": "134"
+  },
+  {
+    "name": "Sky TG24 FHD",
+    "sid": "466",
+    "icon": "https://i.ibb.co/CKR0yQf/Sky-TG24-Logo-2021-svg.png",
+    "category_id": "137"
+  },
+  {
+    "name": "Sky TG24 FHD (PLUS)",
+    "sid": "88259",
+    "icon": "https://i.ibb.co/CKR0yQf/Sky-TG24-Logo-2021-svg.png",
+    "category_id": "137"
+  },
+  {
+    "name": "Sky TG24 HD",
+    "sid": "467",
+    "icon": "https://i.ibb.co/CKR0yQf/Sky-TG24-Logo-2021-svg.png",
+    "category_id": "137"
+  },
+  {
+    "name": "Sky TG24 HD (PLUS)",
+    "sid": "88260",
+    "icon": "https://i.ibb.co/CKR0yQf/Sky-TG24-Logo-2021-svg.png",
+    "category_id": "137"
+  },
+  {
+    "name": "Sky TG24 SD",
+    "sid": "468",
+    "icon": "https://i.ibb.co/CKR0yQf/Sky-TG24-Logo-2021-svg.png",
+    "category_id": "137"
+  }
+]
