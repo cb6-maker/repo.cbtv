@@ -40,8 +40,8 @@ HLS_SERVERS = {
             'Accept': 'audio/x-mpegurl,application/vnd.apple.mpegurl,text/plain,*/*',
             'Cache-Control': 'no-cache'
         },
-        'pin_host': False,
-        'sync_nodes': True,
+        'pin_host': True,
+        'sync_nodes': False,
         'exclude_hosts': (),
         'tag': 'S15',
     },
