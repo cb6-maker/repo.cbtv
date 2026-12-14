@@ -505,9 +505,11 @@ def _s14_worker_loop(sess_key, worker_id=None):
                             if local <= kodi_floor:
                                 continue
                             if local >= sess.get('media_seq', 0):
-                                # Su server con pin_host o sync_nodes (S14/S15) aggiorna SEMPRE l'URL col token fresco
-                                # per tutti i segmenti non ancora completati da Kodi (> kodi_floor).
-                                if pin_mode or sync_nodes or local not in seg_dict:
+                                # Su pin_mode aggiorna sempre; su sync_nodes (S14) rinnova il token solo se stesso host
+                                # per evitare che un edge sfasato di ±1 sovrascriva segmenti gia' registrati da un altro edge.
+                                if local not in seg_dict or pin_mode:
+                                    seg_dict[local] = (inf, url)
+                                elif sync_nodes and urlparse(seg_dict[local][1]).netloc == urlparse(url).netloc:
                                     seg_dict[local] = (inf, url)
                         if has_new_segment:
                             sess['last_new_ts'] = time.time()
@@ -581,17 +583,20 @@ class FreeshotProxyHandler(BaseHTTPRequestHandler):
                     is_startup_seg = not sess.get('served_any_seg', False)
                     try:
                         seq_num = int(seq)
-                        actual_seq = seq_num
+                        actual_seq = seq_num + sess.get('dedup_shift', 0)
                     except (TypeError, ValueError):
                         pass
                     seg_dict = sess.get('segments', {})
-                    if seq_num is not None and seg_dict:
-                        if seq_num in seg_dict:
+                    if actual_seq is not None and seg_dict:
+                        if actual_seq in seg_dict:
                             # Usa SEMPRE l'URL col token più fresco aggiornato dal worker (non quello vecchio nel parametro &u=)
+                            seg_url = seg_dict[actual_seq][1]
+                        elif seq_num in seg_dict:
+                            actual_seq = seq_num
                             seg_url = seg_dict[seq_num][1]
                         else:
                             min_avail = min(seg_dict.keys())
-                            if seq_num < min_avail:
+                            if actual_seq < min_avail:
                                 # Il segmento richiesto è già uscito dalla finestra di 6 segmenti del server:
                                 # servi il primo segmento vivo dello stesso nodo per evitare 502 SEG_GIVEUP / EOF.
                                 actual_seq = min_avail
@@ -706,19 +711,24 @@ class FreeshotProxyHandler(BaseHTTPRequestHandler):
                             nxt = segs_map.get(target_s + step)
                             if nxt and nxt[1] != seg_url:
                                 candidates.append((target_s + step, nxt[1]))
+            dedup_delta = 0
+            orig_target = actual_seq if actual_seq is not None else seq_num
             for cand_seq, cand_url in candidates:
                 data2, att2, ms2, _ = _s14_download_segment(cand_url, sid=sid, seq=str(cand_seq), source=source)
                 if data2:
                     sig2 = len(data2)
                     pts2 = self._segment_first_pts(data2)
                     if sig2 not in recent_snapshot and sig2 != sig and (is_disc_seq or not self._pts_is_backward(pts2, prev_pts)):
-                        _s14_log(f"SEG_DEDUP sid={sid} seq={seq} -> {cand_seq} bytes={len(data2)} ms={ms2} pts={cand_pts}->{pts2}", xbmc.LOGWARNING, source=source)
+                        dedup_delta = cand_seq - orig_target
+                        _s14_log(f"SEG_DEDUP sid={sid} seq={seq} -> {cand_seq} (+{dedup_delta}) bytes={len(data2)} ms={ms2} pts={cand_pts}->{pts2}", xbmc.LOGWARNING, source=source)
                         data, attempt, ms, sig, cand_pts = data2, att2, ms2, sig2, pts2
                         actual_seq = cand_seq
                         break
             with S14_LOCK:
                 sess = S14_SESSION_CACHE.get(sess_key)
                 if sess:
+                    if dedup_delta > 0:
+                        sess['dedup_shift'] = sess.get('dedup_shift', 0) + dedup_delta
                     if cand_pts is not None:
                         sess['last_served_pts'] = cand_pts
                     recent = sess.setdefault('recent_sigs', [])
