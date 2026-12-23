@@ -34,14 +34,14 @@ HLS_SERVERS = {
         'tag': 'S14',
     },
     's15': {
-        'base_url': 'http://aopcwalkch.jvishysivc.xyz:25461/live/Karme1x2/Cecio1x2',
+        'base_url': 'http://primark.mywire.org:26650/live/UmpZzi003/GXpGJ9BLD3',
         'headers': {
             'User-Agent': 'VLC/3.0.20 LibVLC/3.0.20',
             'Accept': 'audio/x-mpegurl,application/vnd.apple.mpegurl,text/plain,*/*',
             'Cache-Control': 'no-cache'
         },
-        'pin_host': True,
-        'sync_nodes': False,
+        'pin_host': False,
+        'sync_nodes': True,
         'exclude_hosts': (),
         'tag': 'S15',
     },
