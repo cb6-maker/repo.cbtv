@@ -34,7 +34,7 @@ HLS_SERVERS = {
         'tag': 'S14',
     },
     's15': {
-        'base_url': 'http://primark.mywire.org:26650/live/UmpZzi003/GXpGJ9BLD3',
+        'base_url': 'http://ottrunph.cloudfys.uk:2086/live/UmpZzi003/GXpGJ9BLD3',
         'headers': {
             'User-Agent': 'VLC/3.0.20 LibVLC/3.0.20',
             'Accept': 'audio/x-mpegurl,application/vnd.apple.mpegurl,text/plain,*/*',
